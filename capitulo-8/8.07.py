@@ -1,0 +1,3 @@
+# Exercício 8.7 Defina uma função recursiva que calcule o maior divisor comum
+# (M.D.C.) entre dois números a e b, onde a > b.
+
